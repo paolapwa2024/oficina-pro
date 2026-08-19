@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OficinaPro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+    <header class="topbar">
+
+        <div class="topbar-left">
+            <span class="logo-icon">⚙</span>
+            <span class="logo-text">OficinaPro</span>
+        </div>
+
+        <div class="topbar-right">
+            <span>🔔</span>
+            <span>👤 João</span>
+        </div>
+
+    </header>
+
+
+    <!-- ESTRUTURA PRINCIPAL -->
+    <div class="layout">
+
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <nav>
+
+                <a href="#" class="menu-item">
+                    <span>▦</span>
+                    Dashboard
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>▣</span>
+                    Atendimentos
+                </a>
+
+                <a href="#" class="menu-item active">
+                    <span>♙</span>
+                    Clientes
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>⚙</span>
+                    Mecânicos
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>R$</span>
+                    Financeiro
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>▣</span>
+                    Agendamentos
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>◷</span>
+                    Histórico
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>★</span>
+                    Minha Assinatura
+                </a>
+
+                <a href="#" class="menu-item">
+                    <span>⚙</span>
+                    Configurações
+                </a>
+
+            </nav>
+
+
+            <div class="sidebar-footer">
+
+                <small>Suporte</small>
+
+                <span>WhatsApp</span>
+
+            </div>
+
+        </aside>
+
+
+        <!-- CONTEÚDO -->
+        <main class="content">
+
+            <!-- CABEÇALHO DA PÁGINA -->
+
+            <section class="page-header">
+
+                <div>
+
+                    <h1>Clientes</h1>
+
+                    <p>
+                        Gerencie os clientes cadastrados na oficina.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- BARRA DE FERRAMENTAS -->
+
+            <section class="toolbar">
+
+                <div class="search">
+
+                    <span>🔍</span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Pesquisar cliente..."
+                    >
+
+                </div>
+
+
+                <button class="btn-primary" id="newClientButton">
+
+                    + Novo Cliente
+
+                </button>
+
+            </section>
+
+
+            <!-- TABELA -->
+
+            <section class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Cliente</th>
+                            <th>Telefone</th>
+                            <th>Veículo</th>
+                            <th>Último atendimento</th>
+                            <th>Ações</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="clientTable">
+
+                        <tr>
+
+                            <td>
+                                <strong>Ana Beatriz</strong>
+                                <small>ana@email.com</small>
+                            </td>
+
+                            <td>
+                                (21) 99999-1111
+                            </td>
+
+                            <td>
+                                Honda Civic
+                            </td>
+
+                            <td>
+                                15/08/2026
+                            </td>
+
+                            <td>
+                                <button class="action-button">
+                                    ⋮
+                                </button>
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>Ricardo Mendes</strong>
+                                <small>ricardo@email.com</small>
+                            </td>
+
+                            <td>
+                                (21) 98888-2222
+                            </td>
+
+                            <td>
+                                Toyota Corolla
+                            </td>
+
+                            <td>
+                                10/08/2026
+                            </td>
+
+                            <td>
+                                <button class="action-button">
+                                    ⋮
+                                </button>
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>Mariana Lopes</strong>
+                                <small>mariana@email.com</small>
+                            </td>
+
+                            <td>
+                                (21) 97777-3333
+                            </td>
+
+                            <td>
+                                Fiat Argo
+                            </td>
+
+                            <td>
+                                05/08/2026
+                            </td>
+
+                            <td>
+                                <button class="action-button">
+                                    ⋮
+                                </button>
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
